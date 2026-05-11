@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bayou Bites | Local Flavor, Fresh Daily</title>
+  <meta name="description" content="Bayou Bites is your local family-owned takeout spot serving bold wings, combos, and Southern comfort favorites. View menu and order online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Bayou Bites home">Bayou Bites</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <p class="eyebrow">Family-Owned Local Favorite</p>
+        <h1>Bayou Bites</h1>
+        <p class="hero-slogan">Big flavor. Fast service. Your neighborhood go-to for wings, combos, and comfort food.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://example.com/order" target="_blank" rel="noopener">Order Now</a>
+          <a class="btn btn-secondary" href="#menu">View Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container feature-grid">
+        <article class="feature-card reveal">
+          <h3>Fresh Daily</h3>
+          <p>Made-to-order meals with quality ingredients and signature house sauces.</p>
+        </article>
+        <article class="feature-card reveal">
+          <h3>Quick Takeout</h3>
+          <p>Perfect for lunch breaks, game nights, and last-minute family dinners.</p>
+        </article>
+        <article class="feature-card reveal">
+          <h3>Local Community</h3>
+          <p>Proudly serving our neighborhood with friendly service and comfort food classics.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section section-spacing">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="eyebrow">Menu</p>
+          <h2>Something for Every Craving</h2>
+        </div>
+        <div id="menu-content" class="menu-content"></div>
+      </div>
+    </section>
+
+    <section id="about" class="about section-spacing">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">About Us</p>
+          <h2>From Our Family to Yours</h2>
+          <p>
+            Bayou Bites started as a tiny neighborhood kitchen with one goal: serve honest food that tastes like home.
+            We are family-owned, community-driven, and proud to be the spot locals trust for dependable flavor and warm service.
+          </p>
+          <p>
+            Whether you are grabbing quick takeout or feeding the whole crew, we keep it simple: fresh ingredients, generous portions, and recipes inspired by Southern comfort and Cajun spice.
+          </p>
+        </div>
+        <div class="about-image reveal" role="img" aria-label="Plated local comfort food"></div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials section-spacing">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="eyebrow">Customer Love</p>
+          <h2>What Locals Are Saying</h2>
+        </div>
+        <div id="testimonial-list" class="testimonial-grid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-spacing">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Visit Us</p>
+          <h2>Come Hungry</h2>
+          <ul>
+            <li><strong>Phone:</strong> <a href="tel:+15551234567">(555) 123-4567</a></li>
+            <li><strong>Address:</strong> 101 Bayou Ave, Hometown, ST 00000</li>
+            <li><strong>Hours:</strong></li>
+          </ul>
+          <div class="hours">
+            <p>Mon-Thu: 11:00 AM - 9:00 PM</p>
+            <p>Fri-Sat: 11:00 AM - 11:00 PM</p>
+            <p>Sun: 12:00 PM - 8:00 PM</p>
+          </div>
+          <a class="btn btn-primary inline-btn" href="https://example.com/order" target="_blank" rel="noopener">Start Online Order</a>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+          </div>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe
+            title="Bayou Bites location map"
+            src="https://www.google.com/maps?q=New+Orleans&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Bayou Bites. All rights reserved.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

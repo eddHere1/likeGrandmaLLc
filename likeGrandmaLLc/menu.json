@@ -1,0 +1,82 @@
+{
+  "business": {
+    "name": "Bayou Bites",
+    "slogan": "Big flavor. Fast service."
+  },
+  "menu": [
+    {
+      "category": "Wings",
+      "items": [
+        {
+          "name": "6-Piece Classic Wings",
+          "description": "Choose from Cajun dry rub, honey heat, or garlic pepper.",
+          "price": "$8.99"
+        },
+        {
+          "name": "12-Piece Wing Basket",
+          "description": "Comes with fries and one dipping sauce.",
+          "price": "$14.99"
+        },
+        {
+          "name": "Boneless Bites",
+          "description": "Crispy boneless chicken tossed in your favorite sauce.",
+          "price": "$9.49"
+        }
+      ]
+    },
+    {
+      "category": "Combos",
+      "items": [
+        {
+          "name": "Bayou Combo #1",
+          "description": "5 wings, fries, and a fountain drink.",
+          "price": "$11.99"
+        },
+        {
+          "name": "Shrimp & Chicken Combo",
+          "description": "Fried shrimp, chicken tenders, seasoned fries.",
+          "price": "$15.49"
+        },
+        {
+          "name": "Po' Boy Combo",
+          "description": "Choice of catfish or shrimp po' boy with side and drink.",
+          "price": "$13.99"
+        }
+      ]
+    },
+    {
+      "category": "Drinks",
+      "items": [
+        {
+          "name": "Sweet Tea",
+          "description": "House-brewed Southern sweet tea.",
+          "price": "$2.49"
+        },
+        {
+          "name": "Fountain Drink",
+          "description": "Coke, Sprite, Dr Pepper, lemonade.",
+          "price": "$2.29"
+        },
+        {
+          "name": "Bottled Water",
+          "description": "Chilled spring water.",
+          "price": "$1.99"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Maya R.",
+      "review": "Best wings in town, hands down. The honey heat sauce is unreal."
+    },
+    {
+      "name": "James T.",
+      "review": "Quick service and generous portions. Perfect for takeout nights."
+    },
+    {
+      "name": "Priya L.",
+      "review": "Feels like a neighborhood gem. Friendly staff and great comfort food."
+    }
+  ]
+}
